@@ -1,0 +1,39 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    background-color: black;
+    font-optical-sizing: Foogle Font poppins;
+
+}
+.text{
+    color: white;
+
+}
+.hero-section{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap:15px;
+}
+.poster{
+    width: 200px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(255,255,255, 0.1);
+    transition: tramsfoam 0.3s ease;
+}
+.image-container{
+    flex:1 1 200px;
+    max-width: 250px;
+    text-align: center;
+}
+.poster:hover , img:hover{
+   transition-property:transfoamscale(1.05) ; 
+}
+.h2{
+    text-align: center;
+    margin: 10px 0 5px 0;
+}
